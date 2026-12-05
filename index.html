@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ec4899">
+<link rel="apple-touch-icon" href="icon-192.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market Pro Rifai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛒 MARKET PRO RIFAI</h1>
+    <p>Belanja Mudah, Harga Bersahabat!</p>
+  </header>
+
+  <!-- LOGIN -->
+  <section id="loginPage" class="login-container">
+    <h2>Login Pelanggan</h2>
+    <input type="text" id="username" placeholder="Masukkan username">
+    <input type="password" id="password" placeholder="Masukkan password">
+    <button onclick="login()">Masuk</button>
+    <p>Belum punya akun?
+      <a href="#" onclick="showRegister()">Daftar sekarang</a>
+    </p>
+    <p id="loginMessage"></p>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="registerPage" class="login-container hidden">
+    <h2>Daftar Pelanggan</h2>
+    <input type="text" id="newName" placeholder="Nama lengkap">
+    <input type="text" id="newUsername" placeholder="Buat username">
+    <input type="password" id="newPassword" placeholder="Buat password">
+    <button onclick="register()">Daftar Akun</button>
+    <p>Sudah punya akun?
+      <a href="#" onclick="showLogin()">Login</a>
+    </p>
+    <p id="registerMessage"></p>
+  </section>
+
+  <!-- HALAMAN MARKETPLACE -->
+  <main id="marketPage" class="hidden">
+
+    <div class="welcome">
+      <h2>Selamat Datang, <span id="customerName"></span>!</h2>
+      <button class="logout" onclick="logout()">Logout</button>
+    </div>
+
+    <h2 class="section-title">Produk Pilihan Kami</h2>
+    <div id="productList" class="products"></div>
+
+    <section class="cart">
+      <h2>🛒 Keranjang Belanja</h2>
+      <div id="cartItems">Keranjang masih kosong.</div>
+      <h3>Total: <span id="totalPrice">Rp0</span></h3>
+      <button onclick="checkout()">Buat Pesanan</button>
+    </section>
+
+    <section class="history">
+      <h2>Riwayat Pesanan</h2>
+      <div id="orderHistory">Belum ada pesanan.</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 MARKET PRO RIFAI | Belanja Online</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

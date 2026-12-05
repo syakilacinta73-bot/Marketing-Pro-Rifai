@@ -1,0 +1,178 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f3f6fb;
+  color: #263238;
+}
+
+header {
+  background: linear-gradient(120deg, #075985, #0284c7);
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.login-container {
+  background: white;
+  max-width: 380px;
+  margin: 45px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #0002;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #075985;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 9px 0;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+
+button {
+  background: #0284c7;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #075985;
+}
+
+.login-container button {
+  width: 100%;
+}
+
+.login-container p {
+  margin-top: 15px;
+}
+
+a {
+  color: #0284c7;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#marketPage {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.welcome {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logout {
+  background: #dc2626;
+}
+
+.section-title {
+  margin: 25px 0 15px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.product {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px #0001;
+}
+
+.product .emoji {
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.product h3 {
+  margin-bottom: 8px;
+}
+
+.product p {
+  color: #0284c7;
+  font-weight: bold;
+}
+
+.cart, .history {
+  background: white;
+  margin-top: 25px;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #0001;
+}
+
+.cart h2, .history h2 {
+  margin-bottom: 15px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.remove {
+  background: #dc2626;
+}
+
+footer {
+  background: #075985;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+}
+
+@media(max-width: 500px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  .welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item {
+    flex-wrap: wrap;
+  }
+}
